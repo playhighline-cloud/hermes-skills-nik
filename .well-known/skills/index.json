@@ -1,0 +1,96 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "convex-deploy",
+      "type": "skill-md",
+      "description": "Safe Convex deploy with prod guardrails",
+      "url": "/.well-known/skills/convex-deploy/SKILL.md",
+      "digest": "sha256:0c22448547c57b8398fd8249287151421b58bd89ee7bbfc24188d9596c50e680"
+    },
+    {
+      "name": "davinci-resolve",
+      "type": "skill-md",
+      "description": "Drive DaVinci Resolve edits via MCP",
+      "url": "/.well-known/skills/davinci-resolve/SKILL.md",
+      "digest": "sha256:f3f0dc8b012b158084982d604ab8f1ebf756c331a431cf8376af3b3a3240ea7f"
+    },
+    {
+      "name": "expense-reconcile",
+      "type": "skill-md",
+      "description": "Categorize and split Nik's commingled expenses",
+      "url": "/.well-known/skills/expense-reconcile/SKILL.md",
+      "digest": "sha256:e8141330d8e89449bcf1680ad40e3ef7b6bc815c0abe47f01b9da237a48dc66b"
+    },
+    {
+      "name": "higgsfield-lock",
+      "type": "skill-md",
+      "description": "Lock and tag Higgsfield character elements",
+      "url": "/.well-known/skills/higgsfield-lock/SKILL.md",
+      "digest": "sha256:12c043addb20e349faee70a0b533d2c886dc099a0b80ecbb1f86deefcd1679d1"
+    },
+    {
+      "name": "highline-roster-add",
+      "type": "skill-md",
+      "description": "Add teams to a Highline tournament via browser",
+      "url": "/.well-known/skills/highline-roster-add/SKILL.md",
+      "digest": "sha256:d0ddfa16abf76b6543d67606d8c5387c8faf64223d7bbf67f497b56e53c1d3fd"
+    },
+    {
+      "name": "klaviyo-campaign",
+      "type": "skill-md",
+      "description": "Draft Highline Klaviyo campaigns and guard consent",
+      "url": "/.well-known/skills/klaviyo-campaign/SKILL.md",
+      "digest": "sha256:3ded1e5aedadd5880e59e8a8b7408d9756b77392f51032bcac0bfad0d6217120"
+    },
+    {
+      "name": "klaviyo-convex-sync",
+      "type": "skill-md",
+      "description": "Maintain the Convex to Klaviyo profile sync",
+      "url": "/.well-known/skills/klaviyo-convex-sync/SKILL.md",
+      "digest": "sha256:86213dbd9abe5356bf904d6de35776fe7a4a05cc1da9dbf9d4ea1be90557f3a7"
+    },
+    {
+      "name": "kling-prompt",
+      "type": "skill-md",
+      "description": "Structure Kling 3.0 video prompts for RE:Anime",
+      "url": "/.well-known/skills/kling-prompt/SKILL.md",
+      "digest": "sha256:ad532dc34a41db28dc86e1d64d71e6152bce2b3c51495473f622628905e195d3"
+    },
+    {
+      "name": "linear-triage",
+      "type": "skill-md",
+      "description": "Triage Nik's Linear backlog across both businesses",
+      "url": "/.well-known/skills/linear-triage/SKILL.md",
+      "digest": "sha256:96f8db1c7082ad85c537be529e0130e75bf1d8742f53c539ff0a47cccde23552"
+    },
+    {
+      "name": "nik-voice",
+      "type": "skill-md",
+      "description": "Write emails and texts in Nik's voice",
+      "url": "/.well-known/skills/nik-voice/SKILL.md",
+      "digest": "sha256:d589d1cbe8585d470d7b94587d693cd000b3e0f12983e84ba7e7623dfe06b959"
+    },
+    {
+      "name": "pitch-deck",
+      "type": "skill-md",
+      "description": "Build RE:Anime and REFORGE pitch decks",
+      "url": "/.well-known/skills/pitch-deck/SKILL.md",
+      "digest": "sha256:eae682bde4730020fefb265ead7e654f597b323a8d83392546647736f7852167"
+    },
+    {
+      "name": "sm-permits",
+      "type": "skill-md",
+      "description": "Santa Monica tournament permitting contacts and flow",
+      "url": "/.well-known/skills/sm-permits/SKILL.md",
+      "digest": "sha256:ef90d48f887768c30e47f13cc759aa8d9faf6b79b5188b50a718bd2eaf075d4f"
+    },
+    {
+      "name": "sponsor-outreach",
+      "type": "skill-md",
+      "description": "Source and draft Highline sponsor outreach",
+      "url": "/.well-known/skills/sponsor-outreach/SKILL.md",
+      "digest": "sha256:ce5578ac6aa993316bf86644197b01fa99bbf334d8cf0d11752f5df48261e81f"
+    }
+  ]
+}
